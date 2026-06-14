@@ -1,0 +1,10 @@
+Term
+SameState
+SBA_Percent
+ProcessingTime
+SBA_Appv
+UrbanRural
+GrAppv
+NoEmp
+RetainedJob
+LoanPerEmployee
